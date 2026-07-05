@@ -42,9 +42,9 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6m0008_000.yaml, hash: 'sha256:7cf4059a4faaa09b4e61cd2d772be7d161cce08a1286ade68187c10fe3ec2878'}
+  - {seq: 0, filename: KR6m0008_000.yaml, hash: 'sha256:91eb0a0f0ce86654f6ad4dfa02bb7437f66c5dd224818b73dc2c2936ebc9cc09'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6m0008_000.markers.yaml, hash: 'sha256:fabf68475f8b7c5cc6d8e9921209c47bee0944d48814671cc0d9839b42688b43'}
+  - {seq: 0, role: markers, filename: assets/KR6m0008_000.markers.yaml, hash: 'sha256:7e307b66d03174ead5d9e74aeb3e62350c48b0d360304713c39685f205eab11c'}
 table_of_contents:
 - ref:
     seq: 0
@@ -186,7 +186,4 @@ table_of_contents:
   label: 12 觀生門
   type: mulu
   level: 1
-hash: sha256:29b23defdf019b712f0649c0d484e928bf11d9b2ae4534a8120c68fb5e03694d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a1b17829b44bb256ecb53ecfc70504027a984ec883eedadb142133fd6bcb684b
