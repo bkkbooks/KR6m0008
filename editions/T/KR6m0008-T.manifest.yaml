@@ -19,15 +19,15 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6m0008_000-T.yaml, hash: 'sha256:91eb0a0f0ce86654f6ad4dfa02bb7437f66c5dd224818b73dc2c2936ebc9cc09'}
+  - {seq: 0, filename: KR6m0008_000-T.yaml, hash: 'sha256:3632b2c78efd472d8ba31e3a82c02cc1a0cad1f91ec71918a329809a6677e926'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6m0008_000-T.markers.yaml, hash: 'sha256:6c7ae2f557c5781e06a31019e339ae34d865df92c090824a9fdebfa51f6d0181'}
+  - {seq: 0, role: markers, filename: assets/KR6m0008_000-T.markers.yaml, hash: 'sha256:ad91b7920c97805688d5f12f1a779d47bf66998181728b4675a94409c7f69e84'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6m0008_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 品目
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6m0008_T_000-mulu-2
     span:
-    - front
+    - body
     - 342
     - 342
   label: 序
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6m0008_T_000-mulu-3
     span:
-    - front
+    - body
     - 731
     - 731
   label: 1 觀因緣門
@@ -57,7 +57,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6m0008_T_000-mulu-4
     span:
-    - front
+    - body
     - 1810
     - 1810
   label: 2 觀有果無果門
@@ -67,7 +67,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6m0008_T_000-mulu-5
     span:
-    - front
+    - body
     - 4278
     - 4278
   label: 3 觀緣門
@@ -77,7 +77,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6m0008_T_000-mulu-6
     span:
-    - front
+    - body
     - 4658
     - 4658
   label: 4 觀相門
@@ -87,7 +87,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6m0008_T_000-mulu-7
     span:
-    - front
+    - body
     - 6005
     - 6005
   label: 5 觀有相無相門
@@ -97,7 +97,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6m0008_T_000-mulu-8
     span:
-    - front
+    - body
     - 6339
     - 6339
   label: 6 觀一異門
@@ -107,7 +107,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6m0008_T_000-mulu-9
     span:
-    - front
+    - body
     - 7034
     - 7034
   label: 7 觀有無門
@@ -117,7 +117,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6m0008_T_000-mulu-10
     span:
-    - front
+    - body
     - 7662
     - 7662
   label: 8 觀性門
@@ -127,7 +127,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6m0008_T_000-mulu-11
     span:
-    - front
+    - body
     - 8369
     - 8369
   label: 9 觀因果門
@@ -137,7 +137,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6m0008_T_000-mulu-12
     span:
-    - front
+    - body
     - 8505
     - 8505
   label: 10 觀作者門
@@ -147,7 +147,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6m0008_T_000-mulu-13
     span:
-    - front
+    - body
     - 9992
     - 9992
   label: 11 觀三時門
@@ -157,10 +157,10 @@ table_of_contents:
     seq: 0
     marker_id: KR6m0008_T_000-mulu-14
     span:
-    - front
+    - body
     - 10447
     - 10447
   label: 12 觀生門
   type: mulu
   level: 1
-hash: sha256:f245b8ea394af5dccaef42c4c3a9a99044f9e8d26f4a8bf4a3609d6c0e4434e2
+hash: sha256:ea52c1d7171ae106694216006b20540a7187eced1826a45f2da7fd69975765a5
